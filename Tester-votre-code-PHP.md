@@ -6,8 +6,9 @@ Pour le moments les tests sont les suivants :
 
 Une fois votre code poussé sur GitHub (dépôt principal ou pull request), [https://travis-ci.org/Jeedom-Zigate/jeedom-plugin-zigate](Travis effectuera les mêmes tests).
 
-Installation & tests
---------------------
+Installation des outils  & tests
+--------------------------------
+
 1. Installer les dépendances de DEV:
 ```
 cd CHEMIN/VERS/LE/PLUGIN
