@@ -1,4 +1,4 @@
-Le projet utilise `composer` pour gérer les dépendances et notamment les dépendances de DEV. Composer est également utilisé pour gérer les tests.
+Le projet utilise [composer](https://getcomposer.org/) pour gérer les dépendances et notamment les dépendances de DEV. Composer est également utilisé pour gérer les tests.
 
 Pour le moments les tests sont les suivants :
 
