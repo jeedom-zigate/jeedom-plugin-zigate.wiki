@@ -2,8 +2,9 @@ Le projet utilise [MarkdownLint](https://github.com/markdownlint/markdownlint) p
 
 Une fois votre code poussé sur GitHub (dépôt principal ou pull request), [https://travis-ci.org/Jeedom-Zigate/jeedom-plugin-zigate](Travis effectuera les mêmes tests).
 
-Installation & tests
---------------------
+Installation de mdl & tests
+---------------------------
+
 1. Installer MarkdownLint: https://github.com/markdownlint/markdownlint#installation
 2. Lancer les tests:
 ```
