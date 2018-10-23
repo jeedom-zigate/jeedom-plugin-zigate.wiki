@@ -4,7 +4,7 @@ Pour tester en local :
  
 1. Installer les dépendances avec [bundler](https://bundler.io) :
 ```
-cd CHEMIN/VERS/LE/PLUGIN/doc
+cd CHEMIN/VERS/LE/PLUGIN/docs
 bundler install
 ```
 2. Générer le site :
